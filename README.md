@@ -10,6 +10,25 @@ This paper studies reversible interactions that let each system reveal every sta
 
 A second question concerns prediction. If two preparations agree on every product probability today, will they still agree after a local intervention and further interaction? The paper gives an exact criterion and a two-qubit example in which the same initial probabilities lead to opposite certain outcomes.
 
+## Formal verification
+
+[Lean 4 formalization of Theorem 5.1](./ReciprocalExchange.lean)
+
+The matrix classification theorem (Theorem 5.1) and its
+supporting results have been formally verified in Lean 4.
+The formalization includes an alternative proof of the
+higher-rank case.
+
+The verification covers Theorem 5.1 under its formalized
+hypotheses. Verification of the entire operational
+reconstruction remains outstanding.
+
+The formalization was developed with assistance from
+OpenAI Codex.
+
+Requires Lean 4.19.0 and Mathlib v4.19.0.
+Verification instructions are included in the source file.
+
 ## Guide for readers
 
 - **Sections 2–4** introduce the operational assumptions and derive the ordered spaces and their matrix representation.
