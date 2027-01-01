@@ -1,5 +1,13 @@
 # Complex quantum statistics from reciprocal information exchange
 
+**Preprint:** [Hexagon:2701.00874v1](https://hexagonmath.org/2701.00874v1)
+
+**Originally released on GitHub:** December 31, 2026
+
+**Published on Hexagon:** January 1, 2027
+
+**Formal verification:** [Lean 4 formalization of Theorem 5.1](https://github.com/jlinder8787/reciprocal-information-exchange/releases/tag/lean-v1.0.0)
+
 **Jared Tilton-Linder** · Research preprint · Version 2
 
 **[Read the paper (PDF, 56 pages)](./Reciprocal-Exchange-v2.pdf)**
