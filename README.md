@@ -2,6 +2,8 @@
 
 **Jared Tilton-Linder** · Research preprint · Version 3.0 · January 1, 2027
 
+**Preprint:** [Hexagon:2701.00874v2](https://hexagonmath.org/2701.00874v2)
+
 **[Read the paper (PDF, 67 pages)](Reciprocal-Exchange-v3.0.pdf)** · [LaTeX sources and verification files (ZIP)](Reciprocal-Exchange-v3.0-Source.zip) · [Lean 4 formalization of Theorem 5.1](ReciprocalExchange.lean)
 
 Can two systems be forced to exhibit complex quantum statistics even when local measurements leave part of their joint state undetermined? This paper studies reversible interactions that let each system reveal every state difference of the other. It asks what follows when information invisible to all product measurements must remain invisible at one designated output during the exchange.
